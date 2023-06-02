@@ -11,3 +11,6 @@ Zadatak 2. Kreiraj aplikaciju koja ispisuje račune - pogledaj što na računu t
 
 Zadatak 3. Napravi software za isplatu plaća - primjer kalkulator plaća na internetu https://www.moj-posao.net/Kalkulator-Placa/
 - pročitaj u zakonima kako se računa Bruto u Neto 
+
+
+Primje kalkulatora - https://www.section.io/engineering-education/building-a-calculator-a-javascript-project-for-beginners/
